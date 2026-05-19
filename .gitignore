@@ -1,0 +1,16 @@
+*.parquet
+*.csv
+*.json
+*.png
+*.dat
+*.pptx
+
+__pycache__/
+.DS_Store
+.matplotlib-cache/
+
+monthly_samples/
+project_outputs_four_month/
+outputs/
+transit_inputs/
+external_controls/
